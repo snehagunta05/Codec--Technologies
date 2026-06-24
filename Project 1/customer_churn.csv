@@ -1,0 +1,6 @@
+customerID,gender,SeniorCitizen,tenure,MonthlyCharges,TotalCharges,Churn
+1,Male,0,12,50.5,606,No
+2,Female,1,2,90.0,180,Yes
+3,Male,0,24,70.5,1692,No
+4,Female,0,5,95.0,475,Yes
+5,Male,1,36,60.0,2160,No
